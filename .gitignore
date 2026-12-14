@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# 构建产物（build.sh 会重新生成）
+VPNDoctor.app/
+.build/
+
+# 本地私有目录
+不推送/
